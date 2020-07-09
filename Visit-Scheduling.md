@@ -13,5 +13,7 @@
 
 
 **Overdue** - The visit gets overdue on 4th day of scheduled date. for Example: If visit is scheduled on 16 May 2020 then Overdue date will be 20 May 2020.
-**On Cancel ** - On cancel, a new visit gets scheduled based on the scheduling logic. If visit is cancelled after exit then no new visit gets scheduled.
-**On Unplanned ** - Unplanned visits is not possible in Phulwari. Unplanned visits are hidden.
+
+**On Cancel** - On cancel, a new visit gets scheduled based on the scheduling logic. If visit is cancelled after exit then no new visit gets scheduled.
+
+**On Unplanned** - Unplanned visits is not possible in Phulwari. Unplanned visits are hidden.
