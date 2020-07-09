@@ -8,8 +8,8 @@
 | Visit Day  of  month | Enrolment date | Scheduled Date | Action                 | Encounter Date | Next visit scheduled date |
 |----------------|----------------|----------------|------------------------|----------------|---------------------------|
 | 30             | 1-Jan-2020     | 1-Jan-2020     | Visit completion       | 1-Jan-2020     | 30-Jan-2020               |
-| 30             | 1-Jan-2018     | 30-Jan-2018    | Visit completion       | 30-Jan-2020    | 30-Mar-2020               |
-| 30             | 1-Jan-2018     | 30-Mar-2018    | Visit completion       | 30-Mar-2020    | 30-May-2020               |
+| 30             | 1-Jan-2020     | 30-Jan-2020    | Visit completion       | 30-Jan-2020    | 30-Mar-2020               |
+| 30             | 1-Jan-2020     | 30-Mar-2020    | Visit completion       | 30-Mar-2020    | 30-May-2020               |
 
 
 **Overdue** - The visit gets overdue on 4th day of scheduled date. for Example: If visit is scheduled on 16 May 2020 then Overdue date will be 20 May 2020.
