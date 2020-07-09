@@ -1,11 +1,11 @@
 ## Phulwari Visit Scheduling - 
 ### 1. Child GMP Visit - 
 
-**Schedule **- First GMP visit gets scheduled immediately after enrollment. and then 2nd visit onwards the visit get schedule on the PHULWARI DAY (the day of the month on which phulwari visit needs to be done for the child). This day is provided in the enrollment form. After that the visits gets scheduled every two months.
+**Schedule **- First GMP visit gets scheduled immediately after enrollment. and then 2nd visit onwards the visit get schedule on the PHULWARI DAY/Visit day of Month (the day of the month on which phulwari visit needs to be done for the child). This day is provided in the enrollment form. After that, the visits get scheduled every two months.
 
 **Example**:
 
-| Visit Day  of  month | Enrolment date | Scheduled Date | Action                 | Encounter Date | Next visit scheduled date |
+| Visit Day of month | Enrolment date | Scheduled Date | Action                 | Encounter Date | Next visit scheduled date |
 |----------------|----------------|----------------|------------------------|----------------|---------------------------|
 | 30             | 1-Jan-2020     | 1-Jan-2020     | Visit completion       | 1-Jan-2020     | 30-Jan-2020               |
 | 30             | 1-Jan-2020     | 30-Jan-2020    | Visit completion       | 30-Jan-2020    | 30-Mar-2020               |
