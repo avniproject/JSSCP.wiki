@@ -1,4 +1,4 @@
-## Phulwari Visit Scheduling
+## Phulwari Program Visit Scheduling
 ### Child GMP Visit 
 
 **Schedule** -
@@ -21,6 +21,28 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 **On Unplanned** - Unplanned visits is not possible in Phulwari. Unplanned visits are hidden.
 
 ### Albendazole Tracking Visit 
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+## Phulwari Subject type Visit Scheduling
+
+### Daily Attendance Form
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### Observation Checklist
 
 **Schedule** -
 
@@ -355,6 +377,88 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 **On Unplanned** -
 
 ### TB referral status
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+## Individual Subject type General Visit Schedule 
+
+### TB Family Screening Form
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### TB family member screening form
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### TB Mantoux test result
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### INH Prophylaxis follow up
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### Verbal autopsy child
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### Verbal autopsy newborn
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### Verbal autopsy maternal
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### Death
 
 **Schedule** -
 
