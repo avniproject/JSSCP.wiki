@@ -1,4 +1,4 @@
-## Phulwari Program Visit Scheduling
+## 1. Phulwari Program Visit Scheduling
 ### Child GMP Visit 
 
 **Schedule** -
@@ -30,7 +30,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-## Phulwari Subject type Visit Scheduling
+## 2. Phulwari Subject type Visit Scheduling
 
 ### Daily Attendance Form
 
@@ -52,7 +52,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-## MCH Visit Scheduling
+## 3. MCH Visit Scheduling
 
 ### Mother ANC Home Visit 
 
@@ -176,7 +176,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-## Hypertension Visit Scheduling
+## 4. Hypertension Visit Scheduling
 
 ### Hypertension followup Visit 
 
@@ -208,7 +208,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-## Diabetes Visit Scheduling
+## 5. Diabetes Visit Scheduling
 
 ### Diabetes followup Visit 
 
@@ -240,7 +240,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-## Sickle Cell Visit Scheduling
+## 6. Sickle Cell Visit Scheduling
 
 ### Sickle Cell followup Visit 
 
@@ -272,7 +272,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-## Epilepsy Visit Scheduling
+## 7. Epilepsy Visit Scheduling
 
 ### Epilepsy followup Visit 
 
@@ -304,7 +304,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-## Tuberculosis Visit Scheduling
+## 8. Tuberculosis Visit Scheduling
 
 ### Treatment review
 
@@ -386,7 +386,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-## Individual Subject type General Visit Schedule 
+## 9. Individual Subject type General Visit Schedule 
 
 ### TB Family Screening Form
 
