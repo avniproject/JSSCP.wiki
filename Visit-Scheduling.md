@@ -22,36 +22,344 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 ### Albendazole Tracking Visit 
 
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
 ## MCH Visit Scheduling
 
 ### Mother ANC Home Visit 
 
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
 ### Mother ANC Clinic Visit 
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
 
 ### Mother PNC Visit 
 
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### USG Report
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### Lab Investigation 
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** - 
+
+### Lab Investigations Results for pregnancy-induced diabetes
+
 ### Delivery Visit 
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
 
 ### Abortion Visit
 
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
 ### Abortion follow-up Visit  
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
 
 ### Child Birth Visit 
 
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
 ### Child PNC Visit 
 
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
 ### Child follow-up Visit 
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### Referral Status
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
 
 ## Hypertension Visit Scheduling
 
 ### Hypertension followup Visit 
 
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
 ### Lab Visit 
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### Hypertension referral status
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
 
 ## Diabetes Visit Scheduling
 
+### Diabetes followup Visit 
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### Diabetes lab test
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### Diabetes referral status
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
 ## Sickle Cell Visit Scheduling
+
+### Sickle Cell followup Visit 
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### Sickle Cell lab test
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### Sickle cell referral status
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
 
 ## Epilepsy Visit Scheduling
 
+### Epilepsy followup Visit 
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### Epilepsy lab test
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### Epilepsy referral status
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
 ## Tuberculosis Visit Scheduling
+
+### Treatment review
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### TB Lab test results
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### CBNAAT result
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### LPA Result
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### LJ result
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### Clinic lab result
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### Ganiyari lab result
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### TB referral status
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
