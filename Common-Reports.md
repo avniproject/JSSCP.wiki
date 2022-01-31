@@ -2,25 +2,25 @@
 
 **1.** [Addiction of Enrolment](https://github.com/avniproject/JSSCP/wiki/Common-Reports#1-addiction-at-enrolment)
 
-**2.** Analytics (Incidence and Prevalence)
+**2.** [Analytics (Incidence and Prevalence)](https://github.com/avniproject/JSSCP/wiki/Common-Reports#2-analytics-incidence-and-prevalence)
 
-**3.** BMI Status Enrolment
+**3.** [BMI Status Enrolment](https://github.com/avniproject/JSSCP/wiki/Common-Reports#3-bmi-status-enrolment)
 
-**4.** Compliance of previous month
+**4.** [Compliance of previous month](https://github.com/avniproject/JSSCP/wiki/Common-Reports#4-compliance-of-previous-month)
 
-**5.** Current BMI Status
+**5.** [Current BMI Status](https://github.com/avniproject/JSSCP/wiki/Common-Reports#5-current-bmi-status)
 
-**6.** No of patients enrolled in the program
+**6.** [No of patients enrolled in the program](https://github.com/avniproject/JSSCP/wiki/Common-Reports#6-no-of-patients-enrolled-in-the-program)
 
-**7.** Number of patients followed up at different place
+**7.** [Number of patients followed up at different place](https://github.com/avniproject/JSSCP/wiki/Common-Reports#7-number-of-patients-followed-up-at-different-place)
 
-**8.** Patient treatment status
+**8.** [Patient treatment status](https://github.com/avniproject/JSSCP/wiki/Common-Reports#8-patient-treatment-status)
 
-**9.** Place of referral
+**9.** [Place of referral](https://github.com/avniproject/JSSCP/wiki/Common-Reports#9-place-of-referral)
 
-**10.** Reason for not taking medicines
+**10.** [Reason for not taking medicines](https://github.com/avniproject/JSSCP/wiki/Common-Reports#10-reason-for-not-taking-medicines)
 
-**11.** Referral reason
+**11.** [Referral reason](https://github.com/avniproject/JSSCP/wiki/Common-Reports#11-referral-reason)
 
 ## 1. Addiction at Enrolment
 
