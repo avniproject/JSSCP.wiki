@@ -32,9 +32,27 @@
 
 |Column|Description|
 |:--------|--|
-|||
+|Characteristics|Tobacco/Alcohol|
+|Hypertension - Number|Number of hypertension cases with Tobacco/Alcohol Consumption|
+|Hypertension - Proportion|Proportion of hypertension cases with Tobacco/Alcohol Consumption|
+|Diabetes - Number|Number of Diabetes cases with Tobacco/Alcohol Consumption|
+|Diabetes - Proportion|Proportion of diabetes cases with Tobacco/Alcohol Consumption|
 
 **Filters:** 
+
+Enrolment start date - On enrolment date
+
+Enrolment end date - On enrolment date
+
+Cluster - Name of cluster
+
+Age group - Age group (0-30, 31-50, >50)
+
+Gender - Male, Female, Other
+
+Caste category - General, ST, SC, OBC
+
+Exited - (Yes/No)
 
 ## 2. Analytics (Incidence and Prevalence)
 
