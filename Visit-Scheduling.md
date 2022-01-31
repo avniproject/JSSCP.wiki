@@ -1,5 +1,5 @@
 ## 1. Phulwari Program Visit Scheduling
-### Child GMP Visit 
+### 1.a) Child GMP Visit 
 
 **Schedule** -
 
@@ -20,7 +20,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** - Unplanned visits is not possible in Phulwari. Unplanned visits are hidden.
 
-### Albendazole Tracking Visit 
+### 1.b) Albendazole Tracking Visit 
 
 **Schedule** -
 
@@ -32,7 +32,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 ## 2. Phulwari Subject type Visit Scheduling
 
-### Daily Attendance Form
+### 2.a) Daily Attendance Form
 
 **Schedule** -
 
@@ -42,7 +42,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Observation Checklist
+### 2.b) Observation Checklist
 
 **Schedule** -
 
@@ -54,7 +54,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 ## 3. MCH Visit Scheduling
 
-### Mother ANC Home Visit 
+### 3.a) Mother ANC Home Visit 
 
 **Schedule** -
 
@@ -64,7 +64,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Mother ANC Clinic Visit 
+### 3.b) Mother ANC Clinic Visit 
 
 **Schedule** -
 
@@ -74,7 +74,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Mother PNC Visit 
+### 3.c) Mother PNC Visit 
 
 **Schedule** -
 
@@ -84,7 +84,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### USG Report
+### 3.d) USG Report
 
 **Schedule** -
 
@@ -94,7 +94,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Lab Investigation 
+### 3.e) Lab Investigation 
 
 **Schedule** -
 
@@ -104,9 +104,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** - 
 
-### Lab Investigations Results for pregnancy-induced diabetes
-
-### Delivery Visit 
+### 3.f) Lab Investigations Results for pregnancy-induced diabetes
 
 **Schedule** -
 
@@ -116,7 +114,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Abortion Visit
+### 3.g) Delivery Visit 
 
 **Schedule** -
 
@@ -126,7 +124,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Abortion follow-up Visit  
+### 3.h) Abortion Visit
 
 **Schedule** -
 
@@ -136,7 +134,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Child Birth Visit 
+### 3.i) Abortion follow-up Visit  
 
 **Schedule** -
 
@@ -146,7 +144,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Child PNC Visit 
+### 3.j) Child Birth Visit 
 
 **Schedule** -
 
@@ -156,7 +154,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Child follow-up Visit 
+### 3.k) Child PNC Visit 
 
 **Schedule** -
 
@@ -166,7 +164,17 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Referral Status
+### 3.l) Child follow-up Visit 
+
+**Schedule** -
+
+**Overdue** -
+
+**On Cancel** -
+
+**On Unplanned** -
+
+### 3.m) Referral Status
 
 **Schedule** -
 
@@ -178,7 +186,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 ## 4. Hypertension Visit Scheduling
 
-### Hypertension followup Visit 
+### 4.a) Hypertension followup Visit 
 
 **Schedule** -
 
@@ -188,7 +196,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Lab Visit 
+### 4.b) Lab Visit 
 
 **Schedule** -
 
@@ -198,7 +206,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Hypertension referral status
+### 4.c) Hypertension referral status
 
 **Schedule** -
 
@@ -210,7 +218,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 ## 5. Diabetes Visit Scheduling
 
-### Diabetes followup Visit 
+### 5.a) Diabetes followup Visit 
 
 **Schedule** -
 
@@ -220,7 +228,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Diabetes lab test
+### 5.b) Diabetes lab test
 
 **Schedule** -
 
@@ -230,7 +238,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Diabetes referral status
+### 5.c) Diabetes referral status
 
 **Schedule** -
 
@@ -242,7 +250,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 ## 6. Sickle Cell Visit Scheduling
 
-### Sickle Cell followup Visit 
+### 6.a) Sickle Cell followup Visit 
 
 **Schedule** -
 
@@ -252,7 +260,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Sickle Cell lab test
+### 6.b) Sickle Cell lab test
 
 **Schedule** -
 
@@ -262,7 +270,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Sickle cell referral status
+### 6.c) Sickle cell referral status
 
 **Schedule** -
 
@@ -274,7 +282,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 ## 7. Epilepsy Visit Scheduling
 
-### Epilepsy followup Visit 
+### 7.a) Epilepsy followup Visit 
 
 **Schedule** -
 
@@ -284,7 +292,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Epilepsy lab test
+### 7.b) Epilepsy lab test
 
 **Schedule** -
 
@@ -294,7 +302,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Epilepsy referral status
+### 7.c) Epilepsy referral status
 
 **Schedule** -
 
@@ -306,7 +314,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 ## 8. Tuberculosis Visit Scheduling
 
-### Treatment review
+### 8.a) Treatment review
 
 **Schedule** -
 
@@ -316,7 +324,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### TB Lab test results
+### 8.b) TB Lab test results
 
 **Schedule** -
 
@@ -326,7 +334,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### CBNAAT result
+### 8.c) CBNAAT result
 
 **Schedule** -
 
@@ -336,7 +344,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### LPA Result
+### 8.d) LPA Result
 
 **Schedule** -
 
@@ -346,7 +354,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### LJ result
+### 8.e) LJ result
 
 **Schedule** -
 
@@ -356,7 +364,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Clinic lab result
+### 8.f) Clinic lab result
 
 **Schedule** -
 
@@ -366,7 +374,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Ganiyari lab result
+### 8.g) Ganiyari lab result
 
 **Schedule** -
 
@@ -376,7 +384,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### TB referral status
+### 8.h) TB referral status
 
 **Schedule** -
 
@@ -388,7 +396,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 ## 9. Individual Subject type General Visit Schedule 
 
-### TB Family Screening Form
+### 9.a) TB Family Screening Form
 
 **Schedule** -
 
@@ -398,7 +406,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### TB family member screening form
+### 9.b) TB family member screening form
 
 **Schedule** -
 
@@ -408,7 +416,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### TB Mantoux test result
+### 9.c) TB Mantoux test result
 
 **Schedule** -
 
@@ -418,7 +426,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### INH Prophylaxis follow up
+### 9.d) INH Prophylaxis follow up
 
 **Schedule** -
 
@@ -428,7 +436,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Verbal autopsy child
+### 9.e) Verbal autopsy child
 
 **Schedule** -
 
@@ -438,7 +446,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Verbal autopsy newborn
+### 9.f) Verbal autopsy newborn
 
 **Schedule** -
 
@@ -448,7 +456,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Verbal autopsy maternal
+### 9.g) Verbal autopsy maternal
 
 **Schedule** -
 
@@ -458,7 +466,7 @@ First GMP visit gets scheduled immediately after enrollment. and then 2nd visit 
 
 **On Unplanned** -
 
-### Death
+### 9.h) Death
 
 **Schedule** -
 
