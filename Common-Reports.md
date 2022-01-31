@@ -1,6 +1,6 @@
 # List of Reports
 
-**1.** Addiction at Enrolment
+**1.** [Addiction of Enrolment](https://github.com/avniproject/JSSCP/wiki/Common-Reports#1-addiction-at-enrolment)
 
 **2.** Analytics (Incidence and Prevalence)
 
