@@ -18,17 +18,15 @@
 
 **9.** Patients diagnosed with different types of TB
 
-**10.**
+**10.** Post natal children
 
-**11.**
+**11.** Post natal mothers
 
-**12.**
+**12.** Post natal mother services
 
-**13.**
+**13.** Postnatal Services Child
 
-**14.**
-
-**15.**
+**14.** Referral serviecs
 
 ## 1. ANC - IFA and Calcium Consumption
 
@@ -39,7 +37,7 @@
 **Columns (along with logic for columns except the basic ones):**
 
 |Characteristics|<= 12 weeks-Number|<= 12 weeks-Proportion|13-16 weeks-Number|13-16 weeks-Proportion|17-20 weeks-Number|17-20 weeks-Proportion|21-24 weeks-Number|21-24 weeks-Proportion|25-28 weeks-Number|25-28 weeks-Proportion|29-32 weeks-Number|29-32 weeks-Proportion|33-36 weeks-Number|33-36 weeks-Proportion|After 36 weeks|
-|:---------------|------|----------||||||||||||||
+|:---------------|------|----------|-----|-----|------|-------|------|----|---|----|----|----|----|----|----|
 |Number & Proportion of mothers received IFA tablets during present pregnancy||||||||||||||||
 |Number & Proportion of mothers received calcium tablet during present pregnancy||||||||||||||||
 
@@ -318,99 +316,175 @@ Age group - Age group (Below 50, >50)
 
 No filters
 
-## 10. 
+## 10. Post natal children
 
 **Criteria / Logic for data:**
 
-**Title of Report in Jasper:** 
+**Title of Report in Jasper:** [Post natal children](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FAggregates&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FAggregates%2FPost_Natal_Children&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
 |Characteristics|Number|Proportion|
 |:---------------|------|----------|
-
+|Total PNC visits for Child conducted by MCHW|||
+|Total Children enrolled within 42 days of age|||
+|Total No of children having PNC visits|||
+|Children completed 1 Visit|||
+|Children completed 2 Visits|||
+|Children completed 3 Visits|||
+|Children completed 4 Visits|||
+|Children completed 5 Visits|||
+|Children completed 6 Visits|||
 
 **Filters:** 
 
+Start date - On encounter date
 
+End date - On encounter date
+
+Cluster - Name of cluster
+
+Village - Name of village
+
+MCH User - Name of field users
 
 Exited - (Yes/No)
 
-## 11. 
+## 11. Post natal mothers
 
 **Criteria / Logic for data:**
 
-**Title of Report in Jasper:** 
+**Title of Report in Jasper:** [Post natal mothers](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FAggregates&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FAggregates%2FPost_natal_services_for_mother&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
 |Characteristics|Number|Proportion|
 |:---------------|------|----------|
-
+|Total PNC visits for mother conducted by MCHW|||
+|Total mothers with delivery reported|||
+|Total number of mothers with PNC Visits|||
+|Number of mothers with 1 PNC visit|||
+|Number of mothers with 2 PNC visits|||
+|Number of mothers with 3 PNC visits|||
+|Number of mothers with 4 PNC visits|||
+|Number of mothers with 5 PNC visits|||
+|Number of mothers with 6 PNC visits|||
 
 **Filters:** 
 
+Start date - On encounter date
 
+End date - On encounter date
 
-## 12. 
+Cluster - Name of cluster
+
+Village - Name of village
+
+MCH User - Name of field users
+
+Age group - Age group (Below 50, >50)
+
+## 12. Post natal mother services
 
 **Criteria / Logic for data:**
 
-**Title of Report in Jasper:** 
+**Title of Report in Jasper:** [Post natal mother services](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FAggregates&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FAggregates%2FPost_natal_mother_details&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
 |Characteristics|Number|Proportion|
 |:---------------|------|----------|
-
+|Eligible mothers who received benefit under JSY|||
+|Mothers reported with excessive bleeding|||
+|Mothers reported with unconsciousness|||
+|Mothers with fever|||
+|Mothers with raised BP|||
+|Mothers with foul smelling discharge|||
+|Mothers with seizures|||
+|Mothers with any breast related issues|||
+|Mothers with less breast milk|||
 
 **Filters:** 
 
+Start date - On encounter date
 
+End date - On encounter date
 
-## 13. 
+Cluster - Name of cluster
+
+Village - Name of village
+
+MCH User - Name of field users
+
+Age group - Age group (Below 50, >50)
+
+## 13. Postnatal Services Child
 
 **Criteria / Logic for data:**
 
-**Title of Report in Jasper:** 
+**Title of Report in Jasper:** [Postnatal Services Child](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FAggregates&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FAggregates%2FPostnatal_Services_Child&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
 |Characteristics|Number|Proportion|
 |:---------------|------|----------|
-
+|Newborn with swollen eye/eye discharge|||
+|Newborn with fever|||
+|Newborn with Hypothermia|||
+|Newborn with pus filled rashesh/boils|||
+|Newborn with redness/cracks in the skin fold|||
+|Newborn with yellowing of skin/eyes|||
+|Newborn with respiratory rate >60/min|||
+|Newborn with sepsis|||
+|Children with exclusive breast feeding|||
+|Children breastfed 8 times a day|||
+|Disability by birth|||
 
 **Filters:** 
 
+Start date - On encounter date
 
+End date - On encounter date
 
-## 14. 
+Cluster - Name of cluster
+
+Village - Name of village
+
+MCH User - Name of field users
+
+Gender - Gender of child
+
+## 14. Referral serviecs
 
 **Criteria / Logic for data:**
 
-**Title of Report in Jasper:** 
+**Title of Report in Jasper:** [Referral serviecs](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FAggregates&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FAggregates%2FReferral_serviecs&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
 |Characteristics|Number|Proportion|
 |:---------------|------|----------|
-
-
-**Filters:** 
-
-
-
-## 15. 
-
-**Criteria / Logic for data:**
-
-**Title of Report in Jasper:** 
-
-**Columns (along with logic for columns except the basic ones):**
-
-|Characteristics|Number|Proportion|
-|:---------------|------|----------|
-
+|Newborn Referrals|||
+|Newborn referrals with sepsis|||
+|Referrals used by newborn children|||
+|Post Natal mother referrals|||
+|Referrals used by women enrolled in pregnancy|||
+|Post Natal mother referrals with Sepsis|||
+|Abortion or Post Abortion referrals|||
+|Abortion or Post Abortion referrals with Sepsis|||
+|ANC Referrals|||
+|ANC Referrals for USG|||
 
 **Filters:** 
 
+Start date - On encounter date
+
+End date - On encounter date
+
+Cluster - Name of cluster
+
+Village - Name of village
+
+MCH User - Name of field users
+
+Exited - (Yes/No)
