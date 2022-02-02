@@ -2,7 +2,7 @@
 
 **1.** [Number of patients enrolled with type of disease](https://github.com/avniproject/JSSCP/wiki/Epilepsy-Report#1-number-of-patients-enrolled-with-type-of-disease)
 
-**2.** Patients with control over seizure
+**2.** [Patients with control over seizure](https://github.com/avniproject/JSSCP/wiki/Epilepsy-Report#2-patients-with-control-over-seizure)
 
 ## 1. Number of patients enrolled with type of disease
 
