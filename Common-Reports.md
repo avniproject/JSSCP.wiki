@@ -208,68 +208,169 @@ Exited - (Yes/No)
 
 **Criteria / Logic for data:**
 
-**Title of Report in Jasper:** 
+**Title of Report in Jasper:** [Number of patients followed up at different place](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports%2FNumber_of_patients_followed_up_at_different_place&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Column|Description|
-|:--------|--|
-|||
+|Characteristics|Hypertension-Number|Hypertension-Proportion|Diabetes-Number|Diabetes-Proportion|Sickle cell-Number|Sicklecell-Proportion|Epilepsy-Number|Epilepsy-Proportion|
+|:--------|------|--------|-------|------|------|------|------|------|
+|Subcenter OPD|||||||||
+|Mobile Clinic|||||||||
+|Ganiyari Hospital|||||||||
+|Home|||||||||
+|PSG Meeting|||||||||
+|Followup not done|||||||||
 
 **Filters:** 
+
+Observation start date - On encounter date
+
+Observation end date - On encounter date
+
+Cluster - Name of cluster
+
+Age group - Age group (0-30, 31-50, >50)
+
+Gender - Male, Female, Other
+
+Caste category - General, ST, SC, OBC
+
+Exited - (Yes/No)
 
 ## 8. Patient treatment status
 
 **Criteria / Logic for data:**
 
-**Title of Report in Jasper:** 
+**Title of Report in Jasper:** [Patient treatment status](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports%2FPatient_treatment_status&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Column|Description|
-|:--------|--|
-|||
+|Characterstics|Hypertension-Number|Hypertension-Proportion|Diabetes-Number|Diabetes-Proportion|Sickle cell-Number|Sicklecell-Proportion|Epilepsy-Number|Epilepsy-Proportion|Tuberculosis-Number|Tuberculosis-Proportion|
+|:--------|--||||||||||
+|Home|||||||||||
+|Break in treatment|||||||||||
+|Treatment not breaking|||||||||||
+|Can not calculate yet|||||||||||
 
 **Filters:** 
+
+Observation start date - On encounter date
+
+Observation end date - On encounter date
+
+Enrolment start date - On enrolment date
+
+Enrolment end date - On enrolment date
+
+Cluster - Name of cluster
+
+Age group - Age group (0-30, 31-50, >50)
+
+Gender - Male, Female, Other
+
+Caste category - General, ST, SC, OBC
+
+Exited - (Yes/No)
 
 ## 9. Place of referral
 
 **Criteria / Logic for data:**
 
-**Title of Report in Jasper:** 
+**Title of Report in Jasper:** [Place of referral](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports%2FPlace_of_referral&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Column|Description|
-|:--------|--|
-|||
+|Characterstics|Hypertension-Number|Hypertension-Proportion|Diabetes-Number|Diabetes-Proportion|Sickle cell-Number|Sicklecell-Proportion|Epilepsy-Number|Epilepsy-Proportion|Tuberculosis-Number|Tuberculosis-Proportion|
+|:--------|--||||||||||
+|JSS Mobile clinic|||||||||||
+|JSS subcenter|||||||||||
+|Ganiyari Hospital|||||||||||
+|PHC|||||||||||
+|Community Health Centre|||||||||||
+|District Hospital|||||||||||
+|Medical College|||||||||||
+|Other|||||||||||
 
 **Filters:** 
+
+Observation start date - On encounter date
+
+Observation end date - On encounter date
+
+Cluster - Name of cluster
+
+Age group - Age group (0-30, 31-50, >50)
+
+Gender - Male, Female, Other
+
+Caste category - General, ST, SC, OBC
+
+Exited - (Yes/No)
 
 ## 10. Reason for not taking medicines
 
 **Criteria / Logic for data:**
 
-**Title of Report in Jasper:** 
+**Title of Report in Jasper:** [Reasons for not taking medicines](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports%2FReasons_for_not_taking_medicines&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Column|Description|
-|:--------|--|
-|||
+|Characterstics|Hypertension-Number|Hypertension-Proportion|Diabetes-Number|Diabetes-Proportion|Sickle cell-Number|Sicklecell-Proportion|Epilepsy-Number|Epilepsy-Proportion|Tuberculosis-Number|Tuberculosis-Proportion|
+|:--------|--||||||||||
+|Poor Compliance|||||||||||
+|Forgotten to take medicine|||||||||||
+|Side effects of drugs|||||||||||
+|Patient don’t want to continue medicines from JSS|||||||||||
+|Taking medicines from govt/private hospital/dispensary|||||||||||
+|Taking medicines from traditional healers|||||||||||
+|Others|||||||||||
+|Not answered|||||||||||
 
 **Filters:** 
+
+Observation start date - On encounter date
+
+Observation end date - On encounter date
+
+Cluster - Name of cluster
+
+Age group - Age group (0-30, 31-50, >50)
+
+Gender - Male, Female, Other
+
+Caste category - General, ST, SC, OBC
+
+Exited - (Yes/No)
 
 ## 11. Referral reason
 
 **Criteria / Logic for data:**
 
-**Title of Report in Jasper:** 
+**Title of Report in Jasper:** [Referral reason](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports%2FReferral_reason&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Column|Description|
-|:--------|--|
-|||
+|Characterstics|Hypertension-Number|Hypertension-Proportion|Diabetes-Number|Diabetes-Proportion|Sickle cell-Number|Sicklecell-Proportion|Epilepsy-Number|Epilepsy-Proportion|Tuberculosis-Number|Tuberculosis-Proportion|
+|:--------|--||||||||||
+|Lab and other investigation work up|||||||||||
+|Doctors consultation|||||||||||
+|Annual check|||||||||||
+|Consultation with specialist|||||||||||
+|Admission|||||||||||
+|Other|||||||||||
 
 **Filters:** 
+
+Observation start date - On encounter date
+
+Observation end date - On encounter date
+
+Cluster - Name of cluster
+
+Age group - Age group (0-30, 31-50, >50)
+
+Gender - Male, Female, Other
+
+Caste category - General, ST, SC, OBC
+
+Exited - (Yes/No)
