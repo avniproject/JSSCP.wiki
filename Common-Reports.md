@@ -115,7 +115,7 @@ Exited - (Yes/No)
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Characteristics| Hypertension - Number| Hypertension - Proportion|Diabetes - Number|Diabetes - Proportion|Sickle cell - Number|Sickle cell - Proportion|Sickle cell-Number|Sickle cell-Proportion|Tuberculosis-Number|Tuberculosis- Proportion|
+|Characteristics|Hypertension-Number|Hypertension-Proportion|Diabetes-Number|Diabetes-Proportion|Sickle cell-Number|Sickle cell-Proportion|Sickle cell-Number|Sickle cell-Proportion|Tuberculosis-Number|Tuberculosis- Proportion|
 |:--------------|--------------|-----------|-----------|---------|-------|---------|-----------|---------|--------|-------|
 |Good|||||||||||
 |Poor|||||||||||
@@ -141,29 +141,68 @@ Exited - (Yes/No)
 
 **Criteria / Logic for data:**
 
-**Title of Report in Jasper:** 
+**Title of Report in Jasper:** [Current BMI Status](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports%2FCurrent_BMI_status&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Column|Description|
-|:--------|--|
-|||
+|Characteristics| Hypertension-Number| Hypertension-Proportion|Diabetes-Number|Diabetes-Proportion|Sickle cell-Number|Sickle cell-Proportion|Tuberculosis-Number|Tuberculosis-Proportion|
+|:--------------|--------------|-----------|-----------|---------|-------|---------|-----------|---------|
+|<18.5 (Underweight)|||||||||
+|18.6 -22.99 (Normal)|||||||||
+|23.00 - 27.5 (Overweight)|||||||||
+|>27.50 (Obese)|||||||||
 
 **Filters:** 
+
+Observation start date - On encounter date
+
+Observation end date - On encounter date
+
+Enrolment start date - On enrolment date
+
+Enrolment end date - On enrolment date
+
+Cluster - Name of cluster
+
+Age group - Age group (0-30, 31-50, >50)
+
+Gender - Male, Female, Other
+
+Caste category - General, ST, SC, OBC
+
+Exited - (Yes/No)
 
 ## 6. No of patients enrolled in the program
 
 **Criteria / Logic for data:**
 
-**Title of Report in Jasper:** 
+**Title of Report in Jasper:** [No of patients enrolled in program](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports%2FNo_of_patients_enrolled_in_program&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Column|Description|
+|Characterstics|Number|
 |:--------|--|
-|||
+|Diabetes||
+|Hypertension||
+|Sickle cell||
+|Epilepsy||
+|Tuberculosis||
 
 **Filters:** 
+
+Enrolment start date - On enrolment date
+
+Enrolment end date - On enrolment date
+
+Cluster - Name of cluster
+
+Age group - Age group (0-30, 31-50, >50)
+
+Gender - Male, Female, Other
+
+Caste category - General, ST, SC, OBC
+
+Exited - (Yes/No)
 
 ## 7. Number of patients followed up at different place
 
