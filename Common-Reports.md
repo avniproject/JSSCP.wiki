@@ -84,7 +84,7 @@ Enrolment end date - On enrolment
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Characteristics| Hypertension - Number| Hypertension - Proportion|Diabetes - Number|Diabetes - Proportion|Sickle cell - Number|Sickle cell - Proportion|Tuberculosis-Number|Tuberculosis- Proportion|
+|Characteristics| Hypertension-Number| Hypertension-Proportion|Diabetes-Number|Diabetes-Proportion|Sickle cell-Number|Sickle cell-Proportion|Tuberculosis-Number|Tuberculosis-Proportion|
 |:--------------|--------------|-----------|-----------|---------|-------|---------|-----------|---------|
 |<18.5 (Underweight)|||||||||
 |18.6 -22.99 (Normal)|||||||||
@@ -116,7 +116,7 @@ Exited - (Yes/No)
 **Columns (along with logic for columns except the basic ones):**
 
 |Characteristics| Hypertension - Number| Hypertension - Proportion|Diabetes - Number|Diabetes - Proportion|Sickle cell - Number|Sickle cell - Proportion|Sickle cell-Number|Sickle cell-Proportion|Tuberculosis-Number|Tuberculosis- Proportion|
-|:--------------|--------------|-----------|-----------|---------|-------|---------|-----------|---------|
+|:--------------|--------------|-----------|-----------|---------|-------|---------|-----------|---------|--------|-------|
 |Good|||||||||||
 |Poor|||||||||||
 |Followup not done|||||||||||
