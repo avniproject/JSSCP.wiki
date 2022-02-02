@@ -1,32 +1,32 @@
 # List of Reports
 
-**1.** ANC - IFA and Calcium Consumption
+**1.** [ANC - IFA and Calcium Consumption](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#1-anc---ifa-and-calcium-consumption)
 
-**2.** Antenatal services during pregnancy
+**2.** [Antenatal services during pregnancy](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#2-antenatal-services-during-pregnancy)
 
-**3.** Birth and Death Rate
+**3.** [Birth and Death Rate](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#3-birth-and-death-rate)
 
-**4.** Child Birth
+**4.** [Child Birth](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#4-child-birth)
 
-**5.** Family Screening
+**5.** [Family Screening](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#5-family-screening)
 
-**6.** High risk pregnancies with abnormal lab results
+**6.** [High risk pregnancies with abnormal lab results](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#6-high-risk-pregnancies-with-abnormal-lab-results)
 
-**7.** High risk pregnancy
+**7.** [High risk pregnancy](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#7-high-risk-pregnancy)
 
-**8.** Intranatal Services
+**8.** [Intranatal Services](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#8-intranatal-services)
 
-**9.** Patients diagnosed with different types of TB
+**9.** [Patients diagnosed with different types of TB](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#9-patients-diagnosed-with-different-types-of-tb)
 
-**10.** Post natal children
+**10.** [Post natal children](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#10-post-natal-children)
 
-**11.** Post natal mothers
+**11.** [Post natal mothers](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#11-post-natal-mothers)
 
-**12.** Post natal mother services
+**12.** [Post natal mother services](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#12-post-natal-mother-services)
 
-**13.** Postnatal Services Child
+**13.** [Postnatal Services Child](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#13-postnatal-services-child)
 
-**14.** Referral serviecs
+**14.** [Referral serviecs](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#14-referral-serviecs)
 
 ## 1. ANC - IFA and Calcium Consumption
 
