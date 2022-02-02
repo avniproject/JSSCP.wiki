@@ -1,14 +1,14 @@
 # List of Reports
 
-**1.** Disease status of patients on amlodipin
+**1.** [Disease status of patients on amlodipin](https://github.com/avniproject/JSSCP/wiki/Hypertension-Reports#1-disease-status-of-patients-on-amlodipin)
 
-**2.** Hypertension disease status
+**2.** [Hypertension disease status](https://github.com/avniproject/JSSCP/wiki/Hypertension-Reports#2-hypertension-disease-status)
 
-**3.** Patients enrolled with any complication
+**3.** [Patients enrolled with any complication](https://github.com/avniproject/JSSCP/wiki/Hypertension-Reports#3-patients-enrolled-with-any-complication)
 
-**4.** Patients on various medicines
+**4.** [Patients on various medicines](https://github.com/avniproject/JSSCP/wiki/Hypertension-Reports#4-patients-on-various-medicines)
 
-**5.** Patients with any new complications
+**5.** [Patients with any new complications](https://github.com/avniproject/JSSCP/wiki/Hypertension-Reports#5-patients-with-any-new-complications)
 
 ## 1. Disease status of patients on amlodipin
 
