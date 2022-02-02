@@ -62,11 +62,19 @@ Exited - (Yes/No)
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Column|Description|
-|:--------|--|
-|||
+|Characterstics|Incidence|Prevalence|Sex Ratio|Death Rate|
+|:--------|--------------|----------|---------|----------|
+|Hypertension|||||
+|Diabetes|||||
+|Sickle Cell|||||
+|Epilepsy|||||
+|Tuberculosis|||||
 
 **Filters:** 
+
+Enrolment start date - On enrolment 
+
+Enrolment end date - On enrolment
 
 ## 3. BMI Status Enrolment
 
