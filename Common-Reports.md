@@ -246,7 +246,7 @@ Exited - (Yes/No)
 **Columns (along with logic for columns except the basic ones):**
 
 |Characterstics|Hypertension-Number|Hypertension-Proportion|Diabetes-Number|Diabetes-Proportion|Sickle cell-Number|Sicklecell-Proportion|Epilepsy-Number|Epilepsy-Proportion|Tuberculosis-Number|Tuberculosis-Proportion|
-|:--------|--||||||||||
+|:--------|-------|---------|---------|--------|---------|--------|-------|--------|--------|--------|
 |Home|||||||||||
 |Break in treatment|||||||||||
 |Treatment not breaking|||||||||||
@@ -281,7 +281,7 @@ Exited - (Yes/No)
 **Columns (along with logic for columns except the basic ones):**
 
 |Characterstics|Hypertension-Number|Hypertension-Proportion|Diabetes-Number|Diabetes-Proportion|Sickle cell-Number|Sicklecell-Proportion|Epilepsy-Number|Epilepsy-Proportion|Tuberculosis-Number|Tuberculosis-Proportion|
-|:--------|--||||||||||
+|:--------|--------|----------|----------|---------|----------|--------|-------|--------|--------|--------|
 |JSS Mobile clinic|||||||||||
 |JSS subcenter|||||||||||
 |Ganiyari Hospital|||||||||||
@@ -316,7 +316,7 @@ Exited - (Yes/No)
 **Columns (along with logic for columns except the basic ones):**
 
 |Characterstics|Hypertension-Number|Hypertension-Proportion|Diabetes-Number|Diabetes-Proportion|Sickle cell-Number|Sicklecell-Proportion|Epilepsy-Number|Epilepsy-Proportion|Tuberculosis-Number|Tuberculosis-Proportion|
-|:--------|--||||||||||
+|:--------|---------|-----------|------------|--------|---------|--------|---------|--------|-------|-------|
 |Poor Compliance|||||||||||
 |Forgotten to take medicine|||||||||||
 |Side effects of drugs|||||||||||
@@ -351,7 +351,7 @@ Exited - (Yes/No)
 **Columns (along with logic for columns except the basic ones):**
 
 |Characterstics|Hypertension-Number|Hypertension-Proportion|Diabetes-Number|Diabetes-Proportion|Sickle cell-Number|Sicklecell-Proportion|Epilepsy-Number|Epilepsy-Proportion|Tuberculosis-Number|Tuberculosis-Proportion|
-|:--------|--||||||||||
+|:--------|------|-------|-------|-------|------|------|------|-----|-------|--------|
 |Lab and other investigation work up|||||||||||
 |Doctors consultation|||||||||||
 |Annual check|||||||||||
