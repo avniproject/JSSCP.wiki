@@ -26,7 +26,7 @@
 
 **Criteria / Logic for data:**
 
-**Title of Report in Jasper:** 
+**Title of Report in Jasper:** [Addiction at enrollment](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports%2FAddiction_at_enrollment&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
@@ -58,7 +58,7 @@ Exited - (Yes/No)
 
 **Criteria / Logic for data:**
 
-**Title of Report in Jasper:** 
+**Title of Report in Jasper:** [Analytics (Incedence and Prevalence)](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports%2FAnalytics__Incedence_and_Prevalence_&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
@@ -80,29 +80,62 @@ Enrolment end date - On enrolment
 
 **Criteria / Logic for data:**
 
-**Title of Report in Jasper:** 
+**Title of Report in Jasper:** [BMI status enrollment](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports%2FBMI_status_enrollment&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Column|Description|
-|:--------|--|
-|||
+|Characteristics| Hypertension - Number| Hypertension - Proportion|Diabetes - Number|Diabetes - Proportion|Sickle cell - Number|Sickle cell - Proportion|Tuberculosis-Number|Tuberculosis- Proportion|
+|:--------------|--------------|-----------|-----------|---------|-------|---------|-----------|---------|
+|<18.5 (Underweight)|||||||||
+|18.6 -22.99 (Normal)|||||||||
+|23.00 - 27.5 (Overweight)|||||||||
+|>27.50 (Obese)|||||||||
 
 **Filters:** 
+
+Enrolment start date - On enrolment date
+
+Enrolment end date - On enrolment date
+
+Cluster - Name of cluster
+
+Age group - Age group (0-30, 31-50, >50)
+
+Gender - Male, Female, Other
+
+Caste category - General, ST, SC, OBC
+
+Exited - (Yes/No)
 
 ## 4. Compliance of previous month
 
 **Criteria / Logic for data:**
 
-**Title of Report in Jasper:** 
+**Title of Report in Jasper:** [Compliance of previous month](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports%2FCompliance_of_previous_month&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
-|Column|Description|
-|:--------|--|
-|||
+|Characteristics| Hypertension - Number| Hypertension - Proportion|Diabetes - Number|Diabetes - Proportion|Sickle cell - Number|Sickle cell - Proportion|Sickle cell-Number|Sickle cell-Proportion|Tuberculosis-Number|Tuberculosis- Proportion|
+|:--------------|--------------|-----------|-----------|---------|-------|---------|-----------|---------|
+|Good|||||||||||
+|Poor|||||||||||
+|Followup not done|||||||||||
 
 **Filters:** 
+
+Observation start date - On encounter date
+
+Observation end date - On encounter date
+
+Cluster - Name of cluster
+
+Age group - Age group (0-30, 31-50, >50)
+
+Gender - Male, Female, Other
+
+Caste category - General, ST, SC, OBC
+
+Exited - (Yes/No)
 
 ## 5. Current BMI Status
 
