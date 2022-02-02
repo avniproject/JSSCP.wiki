@@ -1,9 +1,12 @@
 # List of Reports
 
-**1.** Disease Status fasting
-**2.** Disease Status HbA1C
-**3.** Patient enrolled with any existing complications
-**4.** Patient with any new complications
+**1.** [Disease Status fasting](https://github.com/avniproject/JSSCP/wiki/Diabetes-Reports#1-disease-status-fasting)
+
+**2.** [Disease Status HbA1C](https://github.com/avniproject/JSSCP/wiki/Diabetes-Reports#2-disease-status-hba1c)
+
+**3.** [Patient enrolled with any existing complications](https://github.com/avniproject/JSSCP/wiki/Diabetes-Reports#3-patient-enrolled-with-any-existing-complications)
+
+**4.** [Patient with any new complications](https://github.com/avniproject/JSSCP/wiki/Diabetes-Reports#4-patient-with-any-new-complications)
 
 ## 1. Disease Status fasting
 
