@@ -180,17 +180,21 @@ Exited - (Yes/No)
 
 **Criteria / Logic for data:**
 
+1. Show the number of patients enrolled in the program. 
+2. By default show non-exit, non-voided. 
+3. if exit filter selected then show exited cases also.
+
 **Title of Report in Jasper:** [No of patients enrolled in program](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports%2FNo_of_patients_enrolled_in_program&standAlone=true)
 
 **Columns (along with logic for columns except the basic ones):**
 
 |Characterstics|Number|
 |:--------|--|
-|Diabetes||
-|Hypertension||
-|Sickle cell||
-|Epilepsy||
-|Tuberculosis||
+|Diabetes|Show the number of patients enrolled in the Diabetes program.|
+|Hypertension|Show the number of patients enrolled in the Hypertension program.|
+|Sickle cell|Show the number of patients enrolled in the Sickle-cell program.|
+|Epilepsy|Show the number of patients enrolled in the Epilepsy program.|
+|Tuberculosis|Show the number of patients enrolled in the Tuberculosis program.|
 
 **Filters:** 
 
@@ -218,8 +222,8 @@ Exited - (Yes/No)
 
 |Characteristics|Hypertension-Number|Hypertension-Proportion|Diabetes-Number|Diabetes-Proportion|Sickle cell-Number|Sicklecell-Proportion|Epilepsy-Number|Epilepsy-Proportion|
 |:--------|------|--------|-------|------|------|------|------|------|
-|Subcenter OPD|||||||||
-|Mobile Clinic|||||||||
+|Subcenter OPD|Latest followup in HTN program. if Place of followup = Subcenter OPD|where followup done in SC OPD/total enrolment*100|Latest followup in DM program. if Place of followup = Subcenter OPD|where followup done in SC OPD/total enrolment*100|Latest followup in HTN program. if Place of followup = Subcenter OPD|where followup done in SC OPD/total enrolment*100|Latest followup in Epilepsy program. if Place of followup = Subcenter OPD|where followup done in SC OPD/total enrolment*100|
+|Mobile Clinic|Latest followup in HTN program. if Place of followup = Mobile Clinic|where followup done in mobile clinic/total enrolment*100|	Latest followup in DM program. if Place of followup = Mobile Clinic|where followup done in mobile clinic/total enrolment*100|Latest followup in SC program. if Place of followup = Mobile Clinic|where followup done in mobile clinic/total enrolment*100|Latest followup in Epilepsy program. if Place of followup = Mobile Clinic|where followup done in mobile clinic/total enrolment*100|
 |Ganiyari Hospital|||||||||
 |Home|||||||||
 |PSG Meeting|||||||||
