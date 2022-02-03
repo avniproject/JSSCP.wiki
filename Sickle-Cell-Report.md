@@ -1,8 +1,8 @@
 # List of Reports
 
-**1.** Enrolled with type of disease
+**1.** [Enrolled with type of disease](https://github.com/avniproject/JSSCP/wiki/Sickle-Cell-Report#1-enrolled-with-type-of-disease)
 
-**2.** No of patients with any complications in the last visit
+**2.** [No of patients with any complications in the last visit](https://github.com/avniproject/JSSCP/wiki/Sickle-Cell-Report#2-no-of-patients-with-any-complications-in-the-last-visit)
 
 ## 1. Enrolled with type of disease
 
