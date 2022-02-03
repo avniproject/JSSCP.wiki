@@ -1,22 +1,22 @@
 # List of Reports
 
-**1.** 6 minutes walk test
+**1.** [6 minutes walk test](https://github.com/avniproject/JSSCP/wiki/Tuberculosis-Report#1-6-minutes-walk-test)
 
-**2.** Patients diagnosed with different types of TB
+**2.** [Patients diagnosed with different types of TB](https://github.com/avniproject/JSSCP/wiki/Tuberculosis-Report#2-patients-diagnosed-with-different-types-of-tb)
 
-**3.** Patients diagnosed with extrapulmonary TB with different types
+**3.** [Patients diagnosed with extrapulmonary TB with different types](https://github.com/avniproject/JSSCP/wiki/Tuberculosis-Report#3-patients-diagnosed-with-extrapulmonary-tb-with-different-types)
 
-**4.** Patients enrolled with any comorbidity
+**4.** [Patients enrolled with any comorbidity](https://github.com/avniproject/JSSCP/wiki/Tuberculosis-Report#4-patients-enrolled-with-any-comorbidity)
 
-**5.** Patients who are on different phases of treatment with any side effects
+**5.** [Patients who are on different phases of treatment with any side effects](https://github.com/avniproject/JSSCP/wiki/Tuberculosis-Report#5-patients-who-are-on-different-phases-of-treatment-with-any-side-effects)
 
-**6.** TB family screening
+**6.** [TB family screening](https://github.com/avniproject/JSSCP/wiki/Tuberculosis-Report#6-tb-family-screening)
 
-**7.** TB patients with any new comorbidity
+**7.** [TB patients with any new comorbidity](https://github.com/avniproject/JSSCP/wiki/Tuberculosis-Report#7-tb-patients-with-any-new-comorbidity)
 
-**8.** Treatment output
+**8.** [Treatment output](https://github.com/avniproject/JSSCP/wiki/Tuberculosis-Report#8-treatment-output)
 
-**9.** Type of patients enrolled  
+**9.** [Type of patients enrolled  ](https://github.com/avniproject/JSSCP/wiki/Tuberculosis-Report#9-type-of-patients-enrolled)
 
 ## 1. 6 minutes walk test
 
