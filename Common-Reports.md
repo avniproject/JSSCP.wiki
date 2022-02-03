@@ -24,7 +24,9 @@
 
 ## 1. Addiction at Enrolment
 
-**Criteria / Logic for data:**
+**Criteria / Logic for data:** 
+
+This reports shows how many people are enrolled in the program with any of the addiction.
 
 **Title of Report in Jasper:** [Addiction at enrollment](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FCommon_reports%2FAddiction_at_enrollment&standAlone=true)
 
@@ -64,11 +66,13 @@ Exited - (Yes/No)
 
 |Characterstics|Incidence|Prevalence|Sex Ratio|Death Rate|
 |:--------|--------------|----------|---------|----------|
-|Hypertension|||||
-|Diabetes|||||
-|Sickle Cell|||||
-|Epilepsy|||||
-|Tuberculosis|||||
+|Hypertension|(1000*New cases diagnosed (include exit also))/population at risk (all 18+ population of programme village)|Total number of hypertension patients till the end of reporting period (Non-exit cases)|(1000*no.of new male HTN patients)/no.of new female HTN patients|No. of deaths of patients with HT/Total population*100000 in a specific period|
+|Diabetes|(1000*New cases diagnosed)/population at risk of programme village|Same as above for DM|Same as above for DM|No. of deaths of patients with DM/Total population*100000 in a specific period|
+|Sickle Cell|(1000*New cases diagnosed)/Total population of programme village|Same as above for SC|Same as above for SC|No. of deaths of patients with SC/Total population*100000 in a specific period|
+|Epilepsy|(1000*New cases diagnosed)/Total population of programme village|same as above for Epilepsy|same as above for Epilepsy|No. of deaths of patients with Epilepsy/Total population*100000 in a specific period|
+|Tuberculosis|(1000*New cases diagnosed)/Total population of programme village|same as above for TB|same as above for TB|No. of deaths of patients with TB/Total population*100000 in a specific period|
+
+population in the formula = total registration in the system
 
 **Filters:** 
 
@@ -86,8 +90,8 @@ Enrolment end date - On enrolment
 
 |Characteristics| Hypertension-Number| Hypertension-Proportion|Diabetes-Number|Diabetes-Proportion|Sickle cell-Number|Sickle cell-Proportion|Tuberculosis-Number|Tuberculosis-Proportion|
 |:--------------|--------------|-----------|-----------|---------|-------|---------|-----------|---------|
-|<18.5 (Underweight)|||||||||
-|18.6 -22.99 (Normal)|||||||||
+|<18.5 (Underweight)|Where BMI <17.5 in enrolment in HTN|BMI<17.5/total enrolment*100|Where BMI <17.5 in enrolment in DM|BMI<17.5/total enrolment*100|Where BMI <17.5 in enrolment in SC|BMI<17.5/total enrolment*100|Where BMI <17.5 in enrolment in TB|BMI<17.5/total enrolment*100|
+|18.6 -22.99 (Normal)|Where BMI 17.5-22.99 in enrolment in HTN|BMI 17.5 - 22.99/total enrolment*100|Where BMI 17.5-22.99 in enrolment in DM|	BMI 17.5 - 22.99/total enrolment*100|Where BMI 17.5-22.99 in enrolment in SC|BMI 17.5 - 22.99/total enrolment*100|Where BMI 17.5-22.99 in enrolment in TB|BMI 17.5 - 22.99/total enrolment*100|
 |23.00 - 27.5 (Overweight)|||||||||
 |>27.50 (Obese)|||||||||
 
