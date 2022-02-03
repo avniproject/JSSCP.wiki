@@ -8,23 +8,21 @@
 
 **4.** [Child Birth](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#4-child-birth)
 
-**5.** [Family Screening](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#5-family-screening)
+**5.** [High risk pregnancies with abnormal lab results](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#5-high-risk-pregnancies-with-abnormal-lab-results)
 
-**6.** [High risk pregnancies with abnormal lab results](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#6-high-risk-pregnancies-with-abnormal-lab-results)
+**6.** [High risk pregnancy](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#6-high-risk-pregnancy)
 
-**7.** [High risk pregnancy](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#7-high-risk-pregnancy)
+**7.** [Intranatal Services](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#7-intranatal-services)
 
-**8.** [Intranatal Services](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#8-intranatal-services)
+**8.** [Post natal children](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#8-post-natal-children)
 
-**9.** [Post natal children](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#9-post-natal-children)
+**9.** [Post natal mothers](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#9-post-natal-mothers)
 
-**10.** [Post natal mothers](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#10-post-natal-mothers)
+**10.** [Post natal mother services](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#10-post-natal-mother-services)
 
-**11.** [Post natal mother services](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#11-post-natal-mother-services)
+**11.** [Postnatal Services Child](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#11-postnatal-services-child)
 
-**12.** [Postnatal Services Child](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#12-postnatal-services-child)
-
-**13.** [Referral serviecs](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#13-referral-serviecs)
+**12.** [Referral serviecs](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#11-referral-serviecs)
 
 ## 1. ANC - IFA and Calcium Consumption
 
@@ -145,27 +143,7 @@ Village - Name of village
 
 MCH User - Name of field users
 
-## 5. Family Screening
-
-**Criteria / Logic for data:**
-
-**Title of Report in Jasper:** [Family Screening](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FAggregates&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FAggregates%2FFamily_screening&standAlone=true)
-
-**Columns (along with logic for columns except the basic ones):**
-
-|Characteristics|Number|Proportion|
-|:---------------|------|----------|
-|Number of TB patients for which contacts are screened|||
-|No of under 5 years(<=) children screened for TB|||
-|No of people Age >5 years screened for TB|||
-|No of children put on INH prophylaxis|||
-|No of contacts found TB symptomatics|||
-
-**Filters:** 
-
-No filters
-
-## 6. High-risk pregnancies with abnormal lab results
+## 5. High-risk pregnancies with abnormal lab results
 
 **Criteria / Logic for data:**
 
@@ -200,7 +178,7 @@ MCH User - Name of field users
 
 Age group - Age group (Below 50, >50)
 
-## 7. High risk pregnancy
+## 6. High risk pregnancy
 
 **Criteria / Logic for data:**
 
@@ -241,7 +219,7 @@ MCH User - Name of field users
 
 Age group - Age group (Below 50, >50)
 
-## 8. Intranatal Services
+## 7. Intranatal Services
 
 **Criteria / Logic for data:**
 
@@ -294,7 +272,7 @@ MCH User - Name of field users
 
 Age group - Age group (Below 50, >50)
 
-## 9. Post natal children
+## 8. Post natal children
 
 **Criteria / Logic for data:**
 
@@ -328,7 +306,7 @@ MCH User - Name of field users
 
 Exited - (Yes/No)
 
-## 10. Post natal mothers
+## 9. Post natal mothers
 
 **Criteria / Logic for data:**
 
@@ -362,7 +340,7 @@ MCH User - Name of field users
 
 Age group - Age group (Below 50, >50)
 
-## 11. Post natal mother services
+## 10. Post natal mother services
 
 **Criteria / Logic for data:**
 
@@ -396,7 +374,7 @@ MCH User - Name of field users
 
 Age group - Age group (Below 50, >50)
 
-## 12. Postnatal Services Child
+## 11. Postnatal Services Child
 
 **Criteria / Logic for data:**
 
@@ -432,7 +410,7 @@ MCH User - Name of field users
 
 Gender - Gender of child
 
-## 13. Referral serviecs
+## 12. Referral serviecs
 
 **Criteria / Logic for data:**
 
