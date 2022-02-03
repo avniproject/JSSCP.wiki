@@ -224,10 +224,10 @@ Exited - (Yes/No)
 |:--------|------|--------|-------|------|------|------|------|------|
 |Subcenter OPD|Latest followup in HTN program. if Place of followup = Subcenter OPD|where followup done in SC OPD/total enrolment*100|Latest followup in DM program. if Place of followup = Subcenter OPD|where followup done in SC OPD/total enrolment*100|Latest followup in HTN program. if Place of followup = Subcenter OPD|where followup done in SC OPD/total enrolment*100|Latest followup in Epilepsy program. if Place of followup = Subcenter OPD|where followup done in SC OPD/total enrolment*100|
 |Mobile Clinic|Latest followup in HTN program. if Place of followup = Mobile Clinic|where followup done in mobile clinic/total enrolment*100|	Latest followup in DM program. if Place of followup = Mobile Clinic|where followup done in mobile clinic/total enrolment*100|Latest followup in SC program. if Place of followup = Mobile Clinic|where followup done in mobile clinic/total enrolment*100|Latest followup in Epilepsy program. if Place of followup = Mobile Clinic|where followup done in mobile clinic/total enrolment*100|
-|Ganiyari Hospital|||||||||
-|Home|||||||||
-|PSG Meeting|||||||||
-|Followup not done|||||||||
+|Ganiyari Hospital|Latest followup in HTN program. if Place of followup = Ganiyari Hospital|where followup done in ganiyari/total enrolment*100|Latest followup in DM program. if Place of followup = Ganiyari Hospital|where followup done in ganiyari/total enrolment*100|Latest followup in SC program. if Place of followup = Ganiyari Hospital|where followup done in ganiyari/total enrolment*100|Latest followup in Epilepsy program. if Place of followup = Ganiyari Hospital|where followup done in ganiyari/total enrolment*100|
+|Home|Latest followup in HTN program. if Place of followup = Home|where followup done at home/total enrolment*100|Latest followup in DM program. if Place of followup = Home|where followup done at home/total enrolment*100|Latest followup in SC program. if Place of followup = Home|where followup done at home/total enrolment*100|Latest followup in Epilepsy program. if Place of followup = Home|where followup done at home/total enrolment*100|
+|PSG Meeting|Latest followup in HTN program. if Place of followup = PSG meeting|where followup done PSG meeting/total enrolment*100|Latest followup in DM program. if Place of followup = PSG meeting|where followup done PSG meeting/total enrolment*100|Latest followup in SC program. if Place of followup = PSG meeting|where followup done PSG meeting/total enrolment*100|Latest followup in Epilepsy program. if Place of followup = PSG meeting|where followup done PSG meeting/total enrolment*100|
+|Followup not done|Where enrolment done but followup not done |followup not done/Total enrolment*100|Where enrolment done but followup not done |followup not done/Total enrolment*100|Where enrolment done but followup not done |followup not done/Total enrolment*100|Where enrolment done but followup not done |followup not done/Total enrolment*100|
 
 **Filters:** 
 
@@ -255,8 +255,8 @@ Exited - (Yes/No)
 
 |Characterstics|Hypertension-Number|Hypertension-Proportion|Diabetes-Number|Diabetes-Proportion|Sickle cell-Number|Sicklecell-Proportion|Epilepsy-Number|Epilepsy-Proportion|Tuberculosis-Number|Tuberculosis-Proportion|
 |:--------|-------|---------|---------|--------|---------|--------|-------|--------|--------|--------|
-|Home|||||||||||
-|Break in treatment|||||||||||
+|Regular|Latest treatment status of patient = Regular (HTN latest followup - "Patient treatment status")|regular patients/total enrolled in HTN*100|Latest treatment status of patient = Regular (Diabetes latest followup - "Patient treatment status")|regular patients/total enrolled in Diabetes*100|Latest treatment status of patient = Regular (Sickle cell latest followup - "Patient treatment status")|regular patients/total enrolled in Sickle cell*100|Latest treatment status of patient = Regular (Epilepsylatest followup - "Patient treatment status")|regular patients/total enrolled in Epilepsy*100|Latest treatment status of patient = Regular (Tuberculosis latest followup - "Patient treatment status")|regular patients/total enrolled in Tuberculosis*100|
+|Break in treatment|Latest treatment status of patient = Break in treatment (HTN latest followup - "Patient treatment status")|break in treatment patients/total enrolled in HTN*100|Latest treatment status of patient = Break in treatment (Diabetes latest followup - "Patient treatment status")|break in treatment patients/total enrolled in Daibetes*100|Latest treatment status of patient = Break in treatment (Sickle cell latest followup - "Patient treatment status")|break in treatment patients/total enrolled in Sickle cell*100|Latest treatment status of patient = Break in treatment (Epilepsy latest followup - "Patient treatment status")|break in treatment patients/total enrolled in Epilepsy*100|Latest treatment status of patient = Break in treatment (Tuberculosis latest followup - "Patient treatment status")|break in treatment patients/total enrolled in Tuberculosis*100|
 |Treatment not breaking|||||||||||
 |Can not calculate yet|||||||||||
 
