@@ -92,8 +92,8 @@ Enrolment end date - On enrolment
 |:--------------|--------------|-----------|-----------|---------|-------|---------|-----------|---------|
 |<18.5 (Underweight)|Where BMI <17.5 in enrolment in HTN|BMI<17.5/total enrolment*100|Where BMI <17.5 in enrolment in DM|BMI<17.5/total enrolment*100|Where BMI <17.5 in enrolment in SC|BMI<17.5/total enrolment*100|Where BMI <17.5 in enrolment in TB|BMI<17.5/total enrolment*100|
 |18.6 -22.99 (Normal)|Where BMI 17.5-22.99 in enrolment in HTN|BMI 17.5 - 22.99/total enrolment*100|Where BMI 17.5-22.99 in enrolment in DM|	BMI 17.5 - 22.99/total enrolment*100|Where BMI 17.5-22.99 in enrolment in SC|BMI 17.5 - 22.99/total enrolment*100|Where BMI 17.5-22.99 in enrolment in TB|BMI 17.5 - 22.99/total enrolment*100|
-|23.00 - 27.5 (Overweight)|||||||||
-|>27.50 (Obese)|||||||||
+|23.00 - 27.5 (Overweight)|Where BMI 23.00-27.99 in enrolment in HTN|BMI 23.00 - 27.99/total enrolment*100|Where BMI 23.00-27.99 in enrolment in DM|BMI 23.00 - 27.99/total enrolment*100|Where BMI 23.00-27.99 in enrolment in SC|BMI 23.00 - 27.99/total enrolment*100|Where BMI 23.00-27.99 in enrolment in TB|BMI 23.00 - 27.99/total enrolment*100|
+|>27.50 (Obese)|Where BMI >=28.00 in enrolment in HTN|BMI >=28.00/total enrolment*100|Where BMI >=28.00 in enrolment in DM|BMI >=28.00/total enrolment*100|Where BMI >=28.00 in enrolment in SC|BMI >=28.00/total enrolment*100|Where BMI >=28.00 in enrolment in TB|BMI >=28.00/total enrolment*100|
 
 **Filters:** 
 
@@ -121,9 +121,9 @@ Exited - (Yes/No)
 
 |Characteristics|Hypertension-Number|Hypertension-Proportion|Diabetes-Number|Diabetes-Proportion|Sickle cell-Number|Sickle cell-Proportion|Sickle cell-Number|Sickle cell-Proportion|Tuberculosis-Number|Tuberculosis- Proportion|
 |:--------------|--------------|-----------|-----------|---------|-------|---------|-----------|---------|--------|-------|
-|Good|||||||||||
-|Poor|||||||||||
-|Followup not done|||||||||||
+|Good||(From Latest followup - Compliance of previous month)If Compliance of previous month = Poor|Good compliance/total enrolled||||||||
+|Poor|If Compliance of previous month = Poor||||||||||
+|Followup not done|If patient is enrolled but followup not done||||||||||
 
 **Filters:** 
 
