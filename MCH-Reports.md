@@ -16,17 +16,15 @@
 
 **8.** [Intranatal Services](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#8-intranatal-services)
 
-**9.** [Patients diagnosed with different types of TB](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#9-patients-diagnosed-with-different-types-of-tb)
+**9.** [Post natal children](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#9-post-natal-children)
 
-**10.** [Post natal children](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#10-post-natal-children)
+**10.** [Post natal mothers](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#10-post-natal-mothers)
 
-**11.** [Post natal mothers](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#11-post-natal-mothers)
+**11.** [Post natal mother services](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#11-post-natal-mother-services)
 
-**12.** [Post natal mother services](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#12-post-natal-mother-services)
+**12.** [Postnatal Services Child](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#12-postnatal-services-child)
 
-**13.** [Postnatal Services Child](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#13-postnatal-services-child)
-
-**14.** [Referral serviecs](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#14-referral-serviecs)
+**13.** [Referral serviecs](https://github.com/avniproject/JSSCP/wiki/MCH-Reports#13-referral-serviecs)
 
 ## 1. ANC - IFA and Calcium Consumption
 
@@ -296,27 +294,7 @@ MCH User - Name of field users
 
 Age group - Age group (Below 50, >50)
 
-## 9. Patients diagnosed with different types of TB
-
-**Criteria / Logic for data:**
-
-**Title of Report in Jasper:** [Patients diagnosed with different types of TB](https://reporting-jasper.avniproject.org/jasperserver/flow.html?_flowId=viewReportFlow&_flowId=viewReportFlow&ParentFolderUri=%2FJSSCP%2FReports%2FAggregate%2FAggregates&reportUnit=%2FJSSCP%2FReports%2FAggregate%2FAggregates%2FPatients_diagnosed_with_different_types_of_TB&standAlone=true)
-
-**Columns (along with logic for columns except the basic ones):**
-
-|Type of TB|Number|Proportion|
-|:---------------|------|----------|
-|Pulmonary|||
-|Extrapulmonary|||
-|Pulmonary+Extrapulmonary|||
-|Disseminated|||
-|Miliary|||
-
-**Filters:** 
-
-No filters
-
-## 10. Post natal children
+## 9. Post natal children
 
 **Criteria / Logic for data:**
 
@@ -350,7 +328,7 @@ MCH User - Name of field users
 
 Exited - (Yes/No)
 
-## 11. Post natal mothers
+## 10. Post natal mothers
 
 **Criteria / Logic for data:**
 
@@ -384,7 +362,7 @@ MCH User - Name of field users
 
 Age group - Age group (Below 50, >50)
 
-## 12. Post natal mother services
+## 11. Post natal mother services
 
 **Criteria / Logic for data:**
 
@@ -418,7 +396,7 @@ MCH User - Name of field users
 
 Age group - Age group (Below 50, >50)
 
-## 13. Postnatal Services Child
+## 12. Postnatal Services Child
 
 **Criteria / Logic for data:**
 
@@ -454,7 +432,7 @@ MCH User - Name of field users
 
 Gender - Gender of child
 
-## 14. Referral serviecs
+## 13. Referral serviecs
 
 **Criteria / Logic for data:**
 
